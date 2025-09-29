@@ -1,0 +1,5 @@
+{
+  "name": "Restaurant Management System",
+  "description": "A comprehensive admin panel for a pizza and dessert shop to manage products, orders, inventory, and view financial analytics. This system helps in tracking sales, costs, and profitability to make informed business decisions.",
+  "requestFramePermissions": []
+}
